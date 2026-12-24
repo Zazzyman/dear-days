@@ -1,0 +1,20 @@
+# Safety net: ignore everything, then allow only the app's own files by name.
+# A photo, a backup or a book file dropped in here can never be added by accident.
+*
+!.gitignore
+!.nojekyll
+!README.md
+!index.html
+!app.css
+!sw.js
+!manifest.webmanifest
+!js/
+!js/*.js
+!fonts/
+!fonts/averia-*.woff2
+!fonts/mynerve.woff2
+!fonts/LICENSES.txt
+!icons/
+!icons/icon-180.png
+!icons/icon-192.png
+!icons/icon-512.png
